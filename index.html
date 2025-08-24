@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<!--[if lt IE 7]>      <html class="no-js lt-ie9 lt-ie8 lt-ie7"> <![endif]-->
+<!--[if IE 7]>         <html class="no-js lt-ie9 lt-ie8"> <![endif]-->
+<!--[if IE 8]>         <html class="no-js lt-ie9"> <![endif]-->
+<!--[if gt IE 8]>      <html class="no-js"> <!--<![endif]-->
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <title>crypto-project</title>
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" href="index.css">
+    </head>
+    <body>
+        <h1>Crypto Market Tracker</h1>
+
+  <div class="controls">
+    <input type="text" id="searchInput" placeholder="Search by name or symbol">
+    <button onclick="searchData()">Search</button>
+    <button onclick="sortByMarketCap()">Sort by Market Cap</button>
+    <button onclick="sortByChange()">Sort by % Change</button>
+  </div>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Image</th>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Symbol</th>
+        <th>Current Price ($)</th>
+        <th>Total Volume</th>
+        <th>Market Cap</th>
+        <th>% Change (24h)</th>
+      </tr>
+    </thead>
+    <tbody id="cryptoTable"></tbody>
+  </table>
+        
+        <script src="index.js" async defer></script>
+    </body>
+</html>
